@@ -1,0 +1,14 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+*.app/
+*.zip
+/xray
+/SwiftCache/
+*.plist
+*.json
+.env
+.env.*
+*.key
+*.pem
